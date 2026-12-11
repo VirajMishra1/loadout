@@ -250,7 +250,7 @@ Catalog maturity: **53 sourced**, **53 technically inspected**, and **4 selected
 
 <!-- loadout:daily-discovery:start -->
 
-**Discovery snapshot (generated 2026-12-10):** [227 repositories observed](./docs/DISCOVERED.md), including 211 uncataloged review candidates and 16 repositories already in the inspected catalog.
+**Discovery snapshot (generated 2026-12-11):** [227 repositories observed](./docs/DISCOVERED.md), including 211 uncataloged review candidates and 16 repositories already in the inspected catalog.
 <!-- loadout:daily-discovery:end -->
 
 ## Agent support
